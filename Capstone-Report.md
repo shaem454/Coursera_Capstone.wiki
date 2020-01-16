@@ -11,7 +11,7 @@ Obviously the audience for this analysis is focused on my own needs, but is also
 # **Data**
 
 I will use Foursquare API's "venue", "category ID" and location data to compare the availability of sushi restaurants in my local city of Moreland to the 5 largest cities in New Zealand: Auckland, Wellington, Christchurch, Hamilton and Tauranga.
-The data on population size was gathered from the [Australian Bureau of Statistics 2016 Census Data](https://www.abs.gov.au/websitedbs/D3310114.nsf/Home/2016%20QuickStats) and [Statistic New Zealand's 2016 Subnational Population Estimates](https://www.stats.govt.nz/information-releases/subnational-population-estimates-at-30-june-2016-provisional).
+The data on population size was gathered from the [Australian Bureau of Statistics' 2016 Census Data](https://www.abs.gov.au/websitedbs/D3310114.nsf/Home/2016%20QuickStats) and [Statistic New Zealand's 2016 Subnational Population Estimates](https://www.stats.govt.nz/information-releases/subnational-population-estimates-at-30-june-2016-provisional).
 
 # **Methodology** 
 
