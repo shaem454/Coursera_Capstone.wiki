@@ -2,7 +2,7 @@
 
 I moved from Auckland, New Zealand to Melbourne, Australia, 6 years ago. My parents are constantly asking me when I will move back home.
 
-There are many considerations about where to move to (and when) if I do head back, but as my favourite food is sushi, which of the 5 largest New Zealand cities should I live in, out of Auckland, Welington, Christchurch, Hamilton or Tauranga, if I want to have as many options for eating sushi as I do right now in my local city of Moreland, Melbourne?
+There are many considerations about where to move to (and when) if I do head back, but as my favourite food is sushi, which of the 5 largest New Zealand cities should I live in, out of Auckland, Wellington, Christchurch, Hamilton and Tauranga, if I want to have as many options for eating sushi as I do right now in my local city of Moreland, Melbourne?
 
 I am only comparing the 5 largest cities in New Zealand to the City of Moreland, as [Moreland's population size in 2016](https://www.moreland.vic.gov.au/about-us/our-city/demographics-and-data/profile-of-moreland/), of 162,558 would make it the [4th largest city in New Zealand](https://www.stats.govt.nz/information-releases/subnational-population-estimates-at-30-june-2016-provisional) at that time.
 
