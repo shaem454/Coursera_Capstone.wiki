@@ -21,7 +21,7 @@ Obviously the audience for this analysis is focused on my own needs, but is also
 
 I will use Foursquare API's "venue", "category ID" and location data to compare the availability of sushi restaurants in my local city of Brunswick, located in Moreland to the 4 largest cities in New Zealand: Auckland, Wellington, Christchurch and Hamilton.
 The data on population size was gathered from the [Australian Bureau of Statistics' 2016 Census Data](https://www.abs.gov.au/websitedbs/D3310114.nsf/Home/2016%20QuickStats) and [Statistic New Zealand's 2016 Subnational Population Estimates](https://www.stats.govt.nz/information-releases/subnational-population-estimates-at-30-june-2016-provisional).
-The restaurant data will be gathered only from venues within a radius of 1.5 km from the each cities' 'Centre' coordinates, as defined by Foursquare.
+The restaurant data will be gathered only from venues within a radius of 1.5 km from the each cities' center coordinates, as defined by Foursquare.
 
 # **Methodology** 
 
@@ -64,4 +64,4 @@ Given the population size of Christchurch I would have expected it to contain mo
 
 
 # **Conclusion** 
-In conclusion, it seems that if I were to choose a city to live in based solely on the number of sushi restaurants close to the city center, I would be moving back to my old home town of Auckland. My Parents will be happier than my partners', as Hamilton has more centrally located sushi restaurants than Christchurch.
+In conclusion, it seems that if I were to choose a city to live in based solely on the number of sushi restaurants close to the city center, I would be moving back to my old home town of Auckland, and based on the mean location of sushi restaurants, ideally looking for a place to live in Grafton. If I was looking to move closer to family as a secondary consideration, my parents will be happier than my partners', as Hamilton has more centrally located sushi restaurants than Christchurch.
